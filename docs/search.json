@@ -7,6 +7,26 @@
     "text": "Past Projects"
   },
   {
+    "objectID": "projects/project1.html#conclusion",
+    "href": "projects/project1.html#conclusion",
+    "title": "Soybean",
+    "section": "Conclusion",
+    "text": "Conclusion",
+    "crumbs": [
+      "Soybean"
+    ]
+  },
+  {
+    "objectID": "projects/project1.html#links",
+    "href": "projects/project1.html#links",
+    "title": "Soybean",
+    "section": "Links",
+    "text": "Links",
+    "crumbs": [
+      "Soybean"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Isabel Zanartu",
@@ -26,5 +46,25 @@
     "title": "Isabel Zanartu",
     "section": "Education",
     "text": "Education\nB.S. in Ecology with a Minor in Environmental Analysis, University of Louisville | 2027\nCertificate in Geospatial Technologies, University of Louisville | 2027\nA.A. in General Studies, Ivy Tech Community College | 2023"
+  },
+  {
+    "objectID": "projects/project2.html#conclusion",
+    "href": "projects/project2.html#conclusion",
+    "title": "Greenprint",
+    "section": "Conclusion",
+    "text": "Conclusion",
+    "crumbs": [
+      "Greenprint"
+    ]
+  },
+  {
+    "objectID": "projects/project2.html#links",
+    "href": "projects/project2.html#links",
+    "title": "Greenprint",
+    "section": "Links",
+    "text": "Links",
+    "crumbs": [
+      "Greenprint"
+    ]
   }
 ]

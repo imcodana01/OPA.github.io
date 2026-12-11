@@ -3,16 +3,33 @@ project:
   output-dir: docs
 
 website:
+  favicon: Screenshot 2026-12-11 at 17-41-48 Instagram.png
   title: "Isabel Zanartu" 
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
-      - href: projects.qmd
-        text: Projects
+        text: " "
+        icon: "house-door-fill"
+      - sidebar:projects
       - href: contact.qmd
         text: Contact
-
+    right:
+      - href: https://github.com/imcodana01/OPA.github.io
+        text: GitHub
+        icon: github
+        
+  sidebar:
+      id: projects
+      title: "Projects"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - projects/project1.qmd
+        - projects/project2.qmd
+        
 format:
   html:
     theme:
