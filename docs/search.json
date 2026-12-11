@@ -1,16 +1,30 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "OPA",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "objectID": "projects.html#past-projects",
+    "href": "projects.html#past-projects",
+    "title": "Projects",
+    "section": "Past Projects",
+    "text": "Past Projects"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Isabel Zanartu",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "“Undergraduate Student in Ecology”\nUniversity of Louisville"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Isabel Zanartu",
+    "section": "Research Interests",
+    "text": "Research Interests"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Isabel Zanartu",
+    "section": "Education",
+    "text": "Education\nB.S. in Ecology with a Minor in Environmental Analysis, University of Louisville | 2027\nCertificate in Geospatial Technologies, University of Louisville | 2027\nA.A. in General Studies, Ivy Tech Community College | 2023"
   }
 ]

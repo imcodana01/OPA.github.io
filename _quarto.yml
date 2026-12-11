@@ -3,12 +3,15 @@ project:
   output-dir: docs
 
 website:
-  title: "OPA"
+  title: "Isabel Zanartu" 
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: projects.qmd
+        text: Projects
+      - href: contact.qmd
+        text: Contact
 
 format:
   html:
