@@ -27,25 +27,18 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Isabel Zanartu",
-    "section": "",
-    "text": "“Undergraduate Student in Ecology”\nUniversity of Louisville"
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Isabel Zanartu",
-    "section": "Research Interests",
-    "text": "Research Interests"
-  },
-  {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "Isabel Zanartu",
     "section": "Education",
     "text": "Education\nB.S. in Ecology with a Minor in Environmental Analysis, University of Louisville | 2027\nCertificate in Geospatial Technologies, University of Louisville | 2027\nA.A. in General Studies, Ivy Tech Community College | 2023"
+  },
+  {
+    "objectID": "index.html#awards",
+    "href": "index.html#awards",
+    "title": "Isabel Zanartu",
+    "section": "Awards",
+    "text": "Awards"
   },
   {
     "objectID": "projects/project1.html#conclusion",

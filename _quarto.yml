@@ -6,7 +6,7 @@ website:
   favicon: Screenshot 2026-12-11 at 17-41-48 Instagram.png
   title: "Isabel Zanartu" 
   navbar:
-    background: primary
+    background: "#B88244"
     search: true
     left:
       - href: index.qmd
@@ -16,15 +16,16 @@ website:
       - href: contact.qmd
         text: Contact
     right:
+      - href: https://www.linkedin.com/in/isabelzanartu/ 
+        icon: linkedin
       - href: https://github.com/imcodana01/OPA.github.io
-        text: GitHub
         icon: github
         
   sidebar:
       id: projects
       title: "Projects"
       style: "docked"
-      background: dark
+      background: "dark"
       collapse-level: 3
       contents:
         - projects/project1.qmd
