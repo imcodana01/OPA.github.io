@@ -4,6 +4,7 @@ about:
   template: jolla
   image: Screenshot 2026-12-11 at 17-41-48 Instagram.png
 ---
+
 "Undergraduate Student in Ecology"
 
 University of Louisville
@@ -11,8 +12,9 @@ University of Louisville
 ## Research Interests
 
 ## Education
-B.S. in Ecology with a Minor in Environmental Analysis, University of Louisville | 2027
 
-Certificate in Geospatial Technologies, University of Louisville | 2027
+B.S. in Ecology with a Minor in Environmental Analysis, University of Louisville \| 2027
 
-A.A. in General Studies, Ivy Tech Community College | 2023
+Certificate in Geospatial Technologies, University of Louisville \| 2027
+
+A.A. in General Studies, Ivy Tech Community College \| 2023

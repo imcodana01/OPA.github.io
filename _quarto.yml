@@ -24,7 +24,7 @@ website:
       id: projects
       title: "Projects"
       style: "docked"
-      background: light
+      background: dark
       collapse-level: 3
       contents:
         - projects/project1.qmd
